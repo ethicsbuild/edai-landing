@@ -155,6 +155,14 @@ export default function HomePage() {
               </a>
               .
             </p>
+            <p>
+              No institution has commissioned a test yet. The prices are public,
+              with no email needed to see them:{" "}
+              <a href="/commission" className="text-edai-gold underline">
+                Commission a Test
+              </a>
+              .
+            </p>
           </div>
         </div>
       </section>
